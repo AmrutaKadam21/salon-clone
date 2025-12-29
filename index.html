@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="appointment" href="appo.html">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400&display=swap" rel="stylesheet">
+
+</head>
+<body>
+   <script>
+function openMobileMenu() {
+  document.getElementById("mobileMenu").classList.add("active");
+}
+
+function closeMobileMenu() {
+  document.getElementById("mobileMenu").classList.remove("active");
+}
+
+</script>
+
+
+
+
+  <header class="navbar">
+  <div class="nav-container">
+
+
+    <div class="nav-logo">
+      <img src="imgs/juice.png" alt="Juice">
+    </div>
+
+
+ 
+    <ul class="nav-menu">
+      <li><a href="#">SERVICES</a></li>
+      <li><a href="#">SHOP </a></li>
+      <li><a href="#">OFFERS</a></li>
+      <li><a href="#">LOCATE US</a></li>
+      <li><a href="#">FRANCHISE</a></li>
+      <li><a href="#">NEW VENTURE</a></li>
+   
+
+   
+    <div class="nav-right">
+      <a href="appo.html">
+    <button class="book-btn">BOOK APPOINTMENT</button>
+   </a>
+    <div class="cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="cart-count">0</span>
+    </div>
+  </div>
+ </ul>
+ 
+ <div class="hamburger" onclick="openMobileMenu()">
+      <span class="material-icons-outlined">menu</span>
+    </div>
+  </div>
+  
+  
+
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-header">
+<span class="close-btn" onclick="closeMobileMenu()">
+  <span class="material-icons-outlined">close</span>
+</span>
+  </div>
+
+  <ul class="mobile-nav">
+    <li><a href="#">SERVICES</a></li>
+   <li class="has-arrow">
+  <a href="#">SHOP</a>
+  <span class="material-icons-outlined arrow">expand_more</span>
+</li>
+
+    <li><a href="#">OFFERS</a></li>
+    <li><a href="#">LOCATE US</a></li>
+    <li><a href="#">FRANCHISE</a></li>
+    <li><a href="#">NEW VENTURE</a></li>
+
+    <li class="mobile-book">
+      <a href="appo.html">BOOK APPOINTMENT</a>
+    </li>
+
+    <li class="mobile-cart">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span class="cart-count">0</span>
+    </li>
+  </ul>
+</div><section class="hero">
+  <div class="hero-track">
+    <div class="hero-slide slide1">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>WELCOME TO JUICE SALON</h1>
+        <p>CLASSIC BEAUTY WITH A MODERN TOUCH</p>
+        <a href="#" class="hero-btn">VIEW SALON MENU</a>
+      </div>
+    </div>
+    <div class="hero-slide slide2">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>SHOP LUXURY HAIRCARE & BEAUTY</h1>
+        <p>EXPLORE TOP BRANDS</p>
+        <a href="#" class="hero-btn">EXPLORE PRODUCTS</a>
+      </div>
+    </div>
+    <div class="hero-slide slide3">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>JOIN THE JUICE SALON LEGACY</h1>
+        <p>FASTEST GROWING SALON CHAIN IN INDIA</p>
+        <a href="#" class="hero-btn">EXPLORE OPPORTUNITIES</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<script>
+const track = document.querySelector('.hero-track');
+const slides = document.querySelectorAll('.hero-slide');
+let index = 0;
+
+function showSlide(i) {
+  track.style.transform = `translateX(-${i * 100}%)`;
+}
+
+function nextSlide() {
+  index = (index + 1) % slides.length;
+  showSlide(index);
+}
+
+setInterval(nextSlide, 5000);
+
+   
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+
+    hamburger.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+
+    
+  </script>
+
+
+</body>
+
+<div class="container">
+  <div class="group">
+    <div class="text-box">
+      <h1>Indulge in the Extraordinary</h1>
+      <p class="juice-text">
+        JUICE is one of India’s trendiest salon chains with 40+ branches across India, with a
+        widespread presence across metros and mini-metros catering to the beauty needs of ardent
+        fashion followers, trendsetters and celebrities. Being in existence for almost two decades,
+        JUICE has become a leader and benchmark in the hair, beauty and nail care industry.
+      </p>
+    </div>
+
+    <img src="imgs/img2.jpg" alt="Salon Image">
+  </div>
+
+  <button class="btn2">DISCOVER MORE</button>
+</div>
+
+
+     <div class="text2">
+        <span >INDULGE YOURSELF</span>
+        <div>Your Palace of Beauty</div>
+     </div>
+
+     <div class="box">
+        <div class="box1">
+        <img src="imgs/img3.png">
+        <span>Hair<br></span>
+        <p>Hair stylists at JUICE believe that beauty is different for
+             every person which is why they do not mass produce but tailor-make a look, keeping in mind an 
+            individual's features when conceiving their cut and colour</p>
+       </div>
+
+       <div class="box1">
+        <img src="imgs/img4.png">
+        <span>Cosmetology<br></span>
+        <p>Your path to radiant skin starts here with top-notch,
+             advanced cosmetology services especially customised for you at JUICE</p>
+       </div>
+
+       <div class="box1">
+        <img src="imgs/img5.png">
+        <span>Make-Up<br></span>
+        <p>Step into the spotlight with makeup services at JUICE 
+            that highlights your unique style</p>
+       </div>
+
+        <div class="box1">
+        <img src="imgs/img6.png">
+        <span>Nails<br></span>
+        <p>Nail Goals? We’ve got you covered! Our expert team of nail 
+            technicians is all about
+             precision & creating masterpieces with every stroke.</p>
+       </div>
+    </div>
+
+
+   <section class="bgimg">
+    </section>
+
+
+    <div class="gallery">Our Gallery    
+    </div>
+
+    <section class="bgimg2">
+        <div class="overlay">
+           <span></span> 
+            <p>30% off on<br>
+your first visit</br></p>
+<p>*at select locations<br>
+*t&c apply</p>
+
+        </div>
+    </section>
+    
+
+
+      
+   <div class="feedback">
+    <span>Testimonials </span>
+    <h1>
+      Comments & Reviews
+    </h1>
+
+
+
+
+<div class="testimonial-wrapper">
+    <div class="testimonial-track">
+
+        <div class="testimonial-box">
+            <div class="stars">★★★★★</div>
+            <p>
+                Stayed at a hotel nearby and only spoke with all the staff.
+                Mani, Pedi were fantastic and very quick.
+            </p>
+            <h4>Sarah Derecourt</h4>
+        </div>
+
+        <div class="testimonial-box">
+            <div class="stars">★★★★★</div>
+            <p>
+                I had a wonderful time at Juice Salon! The staff is genuinely
+                great, offering superb services.
+            </p>
+            <h4>Astha Mahajan</h4>
+        </div>
+
+        <div class="testimonial-box">
+            <div class="stars">★★★★★</div>
+            <p>
+                Absolutely LOVE the services here, everything from appointment
+                to service is top notch.
+            </p>
+            <h4>Ritu Mishra</h4>
+        </div>
+
+        <div class="testimonial-box">
+            <div class="stars">★★★★★</div>
+            <p>
+                I had a fantastic experience! Staff is truly amazing and very
+                professional.
+            </p>
+            <h4>Aanchal Wadhwani</h4>
+        </div>
+        
+         <div class="testimonial-box">
+            <div class="stars">★★★★★</div>
+            <p>
+                Stayed at a hotel nearby and only spoke with all the staff.
+                Mani, Pedi were fantastic and very quick.
+            </p>
+            <h4>Sarah Derecourt</h4>
+        </div>
+    </div>
+</div>
+
+   </div>
+
+
+   <div class="locations">
+    <span>OUR LOCATIONS</span>
+    <h1>Welcome to Juice</h1>
+    </div>
+  
+
+<section class="container">
+    <div class="article">
+            <div class="slides">
+            <img src="imgs/img11.webp" />
+            <h4>Lucknow</h4>
+            <span>Book Now</span> 
+            </div>
+            <div class="slides"><img src="imgs/img12.webp" /><h4>Pune</h4>
+            <span>Book Now</span> 
+            </div>
+            <div class="slides"> <img src="imgs/img13.webp" /><h4>Mumbai</h4>
+            <span>Book Now</span> 
+            </div>
+            <div class="slides"> <img src="imgs/img15.webp" /><h4>Hyderabad</h4>
+            <span>Book Now</span> 
+            </div>
+          
+            <div class="slides"> <img src="imgs/img14.webp" /><h4>Varanasi</h4>
+           <span>Book Now</span> </div>
+        </div>
+           
+        
+
+        
+    </div>
+</section>
+
+ <div class="news">
+    <span>From The Blog</span>
+    <h1>Our Latest News</h1>
+</div>
+
+<section class="con">
+<div class="news-bar"> 
+    <div class="news-box">
+        <img src="imgs/img17.jpg">
+        <h4>Can Hair Spa Help Reduce Hair Fall?</h4>
+        <span>Aliqum mullam blandit tempor sapien gravida donec ipsum porta justo. Velna vitae auctor congue and magna nihil impedit ...</span>
+    </div>
+    <div class="news-box">
+         <img src="imgs/img18.jpeg">
+          <h4>3 Salon Treatments for Frizzy Hair</h4>
+        <span>Aliqum mullam blandit tempor sapien gravida donec ipsum porta justo. Velna vitae auctor congue and magna nihil impedit ...</span>
+    </div>
+    <div class="news-box">
+         <img src="imgs/img17.jpg">
+          <h4>Can Hair Spa Help Reduce Hair Fall?</h4>
+        <span>Aliqum mullam blandit tempor sapien gravida donec ipsum porta justo. Velna vitae auctor congue and magna nihil impedit ...</span>
+    </div>
+    <div class="news-box">
+         <img src="imgs/img18.jpeg">
+          <h4>3 Salon Treatments for Frizzy Hair</h4>
+        <span>Aliqum mullam blandit tempor sapien gravida donec ipsum porta justo. Velna vitae auctor congue and magna nihil impedit ...</span>
+    </div>
+    <div class="news-box">
+         <img src="imgs/img17.jpg">
+          <h4>Can Hair Spa Help Reduce Hair Fall?</h4>
+        <span>Aliqum mullam blandit tempor sapien gravida donec ipsum porta justo. Velna vitae auctor congue and magna nihil impedit ...</span>
+    </div>
+    <div class="news-box">
+         <img src="imgs/img18.jpeg">
+          <h4>3 Salon Treatments for Frizzy Hair</h4>
+        <span>Aliqum mullam blandit tempor sapien gravida donec ipsum porta justo. Velna vitae auctor congue and magna nihil impedit ...</span>
+    </div>
+</div>
+</section>
+
+</container>
+</section>
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+   
+    <div class="footer-col">
+      <h3>Get in Touch</h3>
+      <p class="footer-subtitle">Head Office</p>
+      <p>
+        502, Sapphire, S.V. road,<br>
+        Khar West, Mumbai, 400052
+      </p>
+      <p>Phone: +91 86559 25011</p>
+      <p>
+        <a href="mailto:customerservice@juicesalon.net">
+          customerservice@juicesalon.net
+        </a>
+      </p>
+    </div>
+
+  
+    <div class="footer-col">
+      <h3>Useful Links</h3>
+      <ul class="footer-links">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Shipping &amp; Refund Policy</a></li>
+      </ul>
+    </div>
+
+   
+    <div class="footer-col">
+      <h3>Stay in the Know</h3>
+      <p>
+        Subscribe our mailing list and be the first to know<br>
+        about special deals!
+      </p>
+      <form class="subscribe-form">
+        <input type="email" placeholder="Email Address" />
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+
+  </div>
+</footer>
+
+
+
+</body>
+</html>

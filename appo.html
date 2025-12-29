@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <header class="navbar">
+  <div class="nav-container">
+
+ <a href="index.html">
+    <div class="nav-logo">
+      <img src="imgs/juice.png" alt="Juice">
+    </div>
+</a>
+
+ 
+    <ul class="nav-menu">
+      <li><a href="#">SERVICES</a></li>
+      <li><a href="#">SHOP </a></li>
+      <li><a href="#">OFFERS</a></li>
+      <li><a href="#">LOCATE US</a></li>
+      <li><a href="#">FRANCHISE</a></li>
+      <li><a href="#">NEW VENTURE</a></li>
+   
+
+   
+    <div class="nav-right">
+      <a href="appo.html">
+    <button class="book-btn">BOOK APPOINTMENT</button>
+   </a>
+    <div class="cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="cart-count">0</span>
+    </div>
+  </div>
+ </ul>
+ 
+ <div class="hamburger" onclick="openMobileMenu()">
+      <span class="material-icons-outlined">menu</span>
+    </div>
+  </div>
+  
+  
+
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-header">
+<span class="close-btn" onclick="closeMobileMenu()">
+  <span class="material-icons-outlined">close</span>
+</span>
+  </div>
+
+  <ul class="mobile-nav">
+    <li><a href="#">SERVICES</a></li>
+   <li class="has-arrow">
+  <a href="#">SHOP</a>
+  <span class="material-icons-outlined arrow">expand_more</span>
+</li>
+
+    <li><a href="#">OFFERS</a></li>
+    <li><a href="#">LOCATE US</a></li>
+    <li><a href="#">FRANCHISE</a></li>
+    <li><a href="#">NEW VENTURE</a></li>
+
+    <li class="mobile-book">
+      <a href="appo.html">BOOK APPOINTMENT</a>
+    </li>
+
+    <li class="mobile-cart">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span class="cart-count">0</span>
+    </li>
+  </ul>
+</div>
+
+
+<section class="appo-hero">
+  <img src="imgs/img20.jpg" alt="Appointment Image">
+
+  <div class="appo-hero-text">
+    <h1>Book an Appointment</h1>
+    <p>Please fill out the appointment form below to make appointment</p>
+  </div>
+</section>
+
+<form class="appointment-form">
+  <div class="form-row">
+    <input type="text" placeholder="First Name*" required />
+    <input type="text" placeholder="Last Name*" required />
+  </div>
+
+  <div class="form-row">
+    <input type="email" placeholder="Email Address*" required />
+    <input type="tel" placeholder="Phone Number*" required />
+  </div>
+
+  <div class="form-row">
+    <select required>
+      <option value="" disabled selected>Select Salon</option>
+      <option> Mumbai (Capital)</option>
+         <option>Pune </option>
+        <option> Nagpur</option> 
+        <option> Nashik </option>
+        <option> Thane</option> 
+        <option> Navi Mumbai</option> 
+         <option>Gurgaon </option>
+      
+    </select>
+    <select required>
+      <option value="" disabled selected>Select Service</option>
+      <option>Face painting</option>
+      <option>Glitter tattoos </option>
+      <option> Hair braiding</option>
+      <option>Henna body art </option>
+      <option> Nail cutting</option>
+      <option>shaping </option>
+      <option>varnishing</option>
+       <option>nail art</option>
+        <option>  nail extensions</option>
+    </select>
+  </div>
+
+  <div class="form-row full-width">
+    <input type="date" placeholder="Appointment Date*" required />
+  </div>
+  <button type="submit">BOOK APPOINTMENT</button>
+</form>
+
+<footer class="footer">
+  <div class="footer-container">
+
+   
+    <div class="footer-col">
+      <h3>Get in Touch</h3>
+      <p class="footer-subtitle">Head Office</p>
+      <p>
+        502, Sapphire, S.V. road,<br>
+        Khar West, Mumbai, 400052
+      </p>
+      <p>Phone: +91 86559 25011</p>
+      <p>
+        <a href="mailto:customerservice@juicesalon.net">
+          customerservice@juicesalon.net
+        </a>
+      </p>
+    </div>
+
+  
+    <div class="footer-col">
+      <h3>Useful Links</h3>
+      <ul class="footer-links">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Shipping &amp; Refund Policy</a></li>
+      </ul>
+    </div>
+
+   
+    <div class="footer-col">
+      <h3>Stay in the Know</h3>
+      <p>
+        Subscribe our mailing list and be the first to know<br>
+        about special deals!
+      </p>
+      <form class="subscribe-form">
+        <input type="email" placeholder="Email Address" />
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+
+  </div>
+</footer>
+
+
+</body>
+</html>
